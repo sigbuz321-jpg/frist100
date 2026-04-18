@@ -1,6 +1,6 @@
-# First100
+# Hectomil
 
-Personal wealth tracker untuk mencapai 100,000,000 IDR pertamamu.
+Your path to eight zeros. Personal wealth tracker untuk mencapai 100 juta pertamamu.
 
 Built with Next.js 14, React, TailwindCSS, ShadCN UI, and Supabase.
 

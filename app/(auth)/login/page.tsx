@@ -32,8 +32,8 @@ export default function LoginPage() {
   return (
     <div className="min-h-screen grid place-items-center bg-neutral-950 text-neutral-100 px-4">
       <div className="w-full max-w-sm">
-        <Link href="/" className="block text-center mb-6 font-bold text-xl">
-          First<span className="text-emerald-400">100</span>
+        <Link href="/" className="block text-center mb-8 font-semibold tracking-tight text-xl">
+          hectomil
         </Link>
         <Card className="bg-neutral-900 border-neutral-800">
           <CardHeader>

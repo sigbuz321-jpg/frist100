@@ -29,8 +29,8 @@ export default function Nav() {
     <nav className="border-b border-neutral-800 bg-neutral-950/80 backdrop-blur sticky top-0 z-10">
       <div className="max-w-6xl mx-auto px-6 py-3 flex items-center justify-between">
         <div className="flex items-center gap-6">
-          <Link href="/dashboard" className="font-bold">
-            First<span className="text-emerald-400">100</span>
+          <Link href="/dashboard" className="font-semibold tracking-tight">
+            hectomil
           </Link>
           <div className="hidden md:flex gap-1">
             {links.map(({ href, label, icon: Icon }) => (
